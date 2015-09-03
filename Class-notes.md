@@ -1,0 +1,3 @@
+Note: I can't guarantee that I'll always post class notes, but for the time being you can find links to the Google Presentation here. Reading notes are not meant to be a substitution for going to class:
+
+Week 1: https://docs.google.com/presentation/d/1E2O1yalQ11v_QNOYuPwrZIgJFva2zxsIdvsLngbRtLE/edit?usp=sharing
