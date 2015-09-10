@@ -3,3 +3,5 @@ Note: I can't guarantee that I'll always post class notes, but for the time bein
 Week 1: https://docs.google.com/presentation/d/1E2O1yalQ11v_QNOYuPwrZIgJFva2zxsIdvsLngbRtLE/edit?usp=sharing
 
 Getting started with Git and Github (preso): https://docs.google.com/presentation/d/1DzMJ06QT7Rvy0lqCBEkFvKn9GrhkrYncGQqhNJXR19s/edit?usp=sharing
+
+Week 2: https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing
