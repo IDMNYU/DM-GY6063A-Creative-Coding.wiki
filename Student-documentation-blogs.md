@@ -11,3 +11,5 @@ Luiz Arruda: https://lea316nyu.wordpress.com/
 Chun Fang Huang : http://chunfanghuang-180.tumblr.com/
 
 Akhil Mandepudi : http://makhil006.tumblr.com/
+
+Xingyu Gu : http://xingyu-gu.com/creative-coding/
