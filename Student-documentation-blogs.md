@@ -1,1 +1,5 @@
 The following are blogs maintained by students of Creative Coding DM-GY 6063:
+
+Izabela Correa: https://learningcreativecoding.wordpress.com/
+Nicole E. Cote: https://nicoleecote.wordpress.com/
+Ryan Thibeault: http://www.ryanthibeault.com/
