@@ -15,3 +15,5 @@ Akhil Mandepudi : http://makhil006.tumblr.com/
 Xingyu Gu : http://xingyu-gu.com/creative-coding/
 
 Tianyu Ren: https://tr1013.wordpress.com
+
+Olivia Hu : http://designwithcode.tumblr.com/ 
