@@ -7,3 +7,5 @@ Getting started with Git and Github (preso): https://docs.google.com/presentatio
 Week 2: https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing
 
 Week 3: https://docs.google.com/presentation/d/1bbWjpFVe61LNR3l_IjBpFmZ8B63NptGgwG490ydWc6c/
+
+Week 4: https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/
