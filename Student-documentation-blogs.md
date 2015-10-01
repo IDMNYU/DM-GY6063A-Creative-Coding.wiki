@@ -17,3 +17,5 @@ Tianyu Ren: https://tr1013.wordpress.com
 Olivia Hu : http://designwithcode.tumblr.com/ 
 
 Xingyu Gu : http://xingyu-gu.com/creative-coding/
+
+Ayanna Seals: http://ayannaseals.tumblr.com/
