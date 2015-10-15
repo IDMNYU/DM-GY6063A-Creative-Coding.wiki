@@ -13,3 +13,5 @@ Week 4: https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJ
 Week 5: https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-iNZ6KXKZuto/edit
 
 Week 6: https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit
+
+Week 7 : https://docs.google.com/presentation/d/10AxpPgsKxpps5qSGPg2xPAsDr7g_Wn7cfGUwPtiSvzY/edit
