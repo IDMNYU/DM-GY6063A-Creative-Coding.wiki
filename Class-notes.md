@@ -18,4 +18,4 @@ Week 7 : https://docs.google.com/presentation/d/10AxpPgsKxpps5qSGPg2xPAsDr7g_Wn7
 
 Week 8 : guest lecture. No notes.
 
-Week 9 :  
+Week 9 : https://docs.google.com/presentation/d/1JfUEz8eAfKa2IgoM4i6pd5cUBy5fwI04JW9p5QfJWmg/edit?usp=sharing
