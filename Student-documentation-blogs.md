@@ -21,3 +21,7 @@ Xingyu Gu : http://xingyu-gu.com/creative-coding/
 Ayanna Seals: http://ayannaseals.tumblr.com/
 
 Siddhi Doshi: http://siddhicreativecoding.tumblr.com/
+
+Carlos Bautista: http://sites.bxmc.poly.edu/~carlosbautistaisaza/ar/
+
+Celine Wu: http://celinew-idm15.tumblr.com/
