@@ -25,3 +25,5 @@ Siddhi Doshi: http://siddhicreativecoding.tumblr.com/
 Carlos Bautista: http://sites.bxmc.poly.edu/~carlosbautistaisaza/ar/
 
 Celine Wu: http://celinew-idm15.tumblr.com/
+
+Monica Raffaelli: https://mmraffaelli.wordpress.com/creativecoding/
