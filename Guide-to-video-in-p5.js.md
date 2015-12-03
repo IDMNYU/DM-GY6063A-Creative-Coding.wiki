@@ -14,7 +14,7 @@ Want to get started really quick and don't have time for video conversion?  Let'
 https://dl.dropboxusercontent.com/u/882054/anni003.mp4
 
 ## Hello World Video
-Let's start with a simple example using the createVideo() method.  This creates a media element DOM element.  Since we're not drawing anything to our canvas, we don't need our draw() method.  Everything we need is taken care of in our setup.
+Let's start with a simple example using the createVideo() method.  This creates a DOM element.  Since we're not drawing anything to our canvas, we don't need our draw() method.  Everything we need is taken care of in our setup.
 
 ```javascript
 /*
@@ -35,6 +35,87 @@ function setup() {
   space.showControls();
   //a centered video element
   space.position(windowWidth/2 - (space.width/2),windowHeight/2 - (space.height/2));
+}
+```
+
+Let's say we want to retrieve some information from our video, like time code, or duration.  To do this, we simply call: ```space.time();``` and ```space.duration() ```
+
+Our example now looks like this:
+```javascript
+/*
+ * @name Video Data
+ * @description <p>Load a video and create a DOM element for it to play inside</p>
+ * <p><em><span class="small"> To run this example locally, you will need the
+ * <a href="http://p5js.org/reference/#/libraries/p5.dom">p5.dom library</a>
+ * at least one video file, and a running <a href="https://github.com/processing/p5.js/wiki/Local-server">local server</a>.</span></em></p>
+ */
+var space;
+
+function setup() {
+  createCanvas(windowWidth,windowHeight);
+  // specify multiple formats for different browsers
+  space = createVideo(['media/anni003.mp4']);
+  space.loop(); // set the video to loop and start playing
+  space.volume(0);//we set the volume to 0 because we don't want
+                  //sound
+  space.showControls();
+  //a centered video element
+  space.position(windowWidth/2 - (space.width/2),windowHeight/2 - (space.height/2));
+
+  textSize(32);
+}
+function draw(){
+  background(255);
+  text("current video time: " + space.time(), 20,32);
+  text("video duration: " + space.duration(), 20,64);
+  
+}
+```
+
+Now that we're warmed up, how about we set some cues to pass callback events at certain breakpoints.  To do that, we'll need the addCue() method like this:
+
+```space.addCue(time, callback, callbackParameter );```
+
+In a full example, let's change the background color of our sketch at 3 seconds, 4 seconds and 6.5 seconds.
+
+```javascript
+/*
+ * @name Video Data
+ * @description <p>Load a video and create a DOM element for it to play inside</p>
+ * <p><em><span class="small"> To run this example locally, you will need the
+ * <a href="http://p5js.org/reference/#/libraries/p5.dom">p5.dom library</a>
+ * at least one video file, and a running <a href="https://github.com/processing/p5.js/wiki/Local-server">local server</a>.</span></em></p>
+ */
+var space;
+var bgColor;
+
+function setup() {
+  bgColor = color(255,255,255);
+  createCanvas(windowWidth,windowHeight);
+  // specify multiple formats for different browsers
+  space = createVideo(['media/anni003.mp4']);
+  space.loop(); // set the video to loop and start playing
+  space.volume(0);//we set the volume to 0 because we don't want
+                  //sound
+  space.showControls();
+  //a centered video element
+  space.position(windowWidth/2 - (space.width/2),windowHeight/2 - (space.height/2));
+
+  textSize(32);
+}
+function draw(){
+  background(bgColor);
+  text("current video time: " + space.time(), 20,32);
+  text("video duration: " + space.duration(), 20,64);
+  
+  space.addCue(3.0, changeBgColor, color(123,0,23));
+  space.addCue(4.0, changeBgColor, color(0,124,23));
+  space.addCue(6.5, changeBgColor, color(23,0,125));
+  
+}
+
+function changeBgColor(col){
+  bgColor = col;
 }
 ```
 
