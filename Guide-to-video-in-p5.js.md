@@ -1,3 +1,43 @@
+#Guide to video in p5.js
+
+This document should get you started with video in p5.js.  To run the examples, you'll need video files on your local machine.  Feel free to use your own files, or you can download open source video from:
+
+- http://www.open-video.org/index.php : most of the downloadable videos are in mpeg1 video format.  
+
+A note on video format: To play video on the web, we'll need the files to be in mpeg4/h264/webm/ogg formats.  If you have Adobe Creative Cloud on your computer, you can use Adobe Media Encoder to transcode video formats.  There are a number of open source alternatives for video transcoding as well.  The most popular open source media transcoder is ffmpeg (https://www.ffmpeg.org/).  
+
+For more information regarding supported video formats on the web, please see:
+https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats
+
+Want to get started really quick and don't have time for video conversion?  Let's use this file for now.
+
+https://dl.dropboxusercontent.com/u/882054/anni003.mp4
+
+## Hello World Video
+Let's start with a simple example using the createVideo() method.  This creates a media element DOM element.  Since we're not drawing anything to our canvas, we don't need our draw() method.  Everything we need is taken care of in our setup.
+
+```javascript
+/*
+ * @name Hello World Video
+ * @description <p>Load a video and create a DOM element for it to play inside</p>
+ * <p><em><span class="small"> To run this example locally, you will need the
+ * <a href="http://p5js.org/reference/#/libraries/p5.dom">p5.dom library</a>
+ * at least one video file, and a running <a href="https://github.com/processing/p5.js/wiki/Local-server">local server</a>.</span></em></p>
+ */
+var space;
+
+function setup() {
+  // specify multiple formats for different browsers
+  space = createVideo(['media/anni003.mp4']);
+  space.loop(); // set the video to loop and start playing
+  space.volume(0);//we set the volume to 0 because we don't want
+                  //sound
+  space.showControls();
+  //a centered video element
+  space.position(windowWidth/2 - (space.width/2),windowHeight/2 - (space.height/2));
+}
+```
+
 ##Video Canvas Example
 ```javascript
 /*
@@ -7,24 +47,25 @@
  * <a href="http://p5js.org/reference/#/libraries/p5.dom">p5.dom library</a>
  * at least one video file, and a running <a href="https://github.com/processing/p5.js/wiki/Local-server">local server</a>.</span></em></p>
  */
-var fingers;
+var space;
 
 function setup() {
-  createCanvas(710, 400);
+  createCanvas(windowWidth, windowHeight);
   // specify multiple formats for different browsers
-  fingers = createVideo(['assets/fingers.mov',
-                         'assets/fingers.webm']);
-  fingers.loop(); // set the video to loop and start playing
-  fingers.hide(); // by default video shows up in separate dom
+  space = createVideo(['media/anni003.mp4']);
+  space.loop(); // set the video to loop and start playing
+  space.hide(); // by default video shows up in separate dom
                   // element. hide it and draw it to the canvas
                   // instead
+  space.volume(0);//we set the volume to 0 because we don't want
+                  //sound
 }
 
 function draw() {
   background(150);
-  image(fingers,10,10); // draw the video frame to canvas
+  image(space,10,10); // draw the video frame to canvas
   filter('GRAY');
-  image(fingers,150,150); // draw a second copy to canvas
+  image(space,150,150); // draw a second copy to canvas
 }
 ```
 
