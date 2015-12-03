@@ -38,6 +38,7 @@ function setup() {
 }
 ```
 
+##Video Data
 Let's say we want to retrieve some information from our video, like time code, or duration.  To do this, we simply call: ```space.time();``` and ```space.duration() ```
 
 Our example now looks like this:
@@ -71,7 +72,7 @@ function draw(){
   
 }
 ```
-
+##Video Cues
 Now that we're warmed up, how about we set some cues to pass callback events at certain breakpoints.  To do that, we'll need the addCue() method like this:
 
 ```space.addCue(time, callback, callbackParameter );```
@@ -80,7 +81,7 @@ In a full example, let's change the background color of our sketch at 3 seconds,
 
 ```javascript
 /*
- * @name Video Data
+ * @name Video Cues
  * @description <p>Load a video and create a DOM element for it to play inside</p>
  * <p><em><span class="small"> To run this example locally, you will need the
  * <a href="http://p5js.org/reference/#/libraries/p5.dom">p5.dom library</a>
@@ -119,7 +120,13 @@ function changeBgColor(col){
 }
 ```
 
+Another helpful function for adding an event handler to the video completion event is ```onended()```
+and works like this:  ```space.onended(handler)``
+
+
 ##Video Canvas Example
+So far, we've read data from our video and added a few cues.  We haven't manipulated the video pixels at all.  Let's go ahead and draw our video element on our canvas.
+
 ```javascript
 /*
  * @name Video Canvas
@@ -149,6 +156,19 @@ function draw() {
   image(space,150,150); // draw a second copy to canvas
 }
 ```
+
+Notice the ```filter()``` method.  There are currently 8 filters we can apply to images, and they are:
+
+- threshold
+- gray
+- invert
+- posterize
+- opaque
+- blur
+- errode
+- dillate 
+
+Try playing with each of the filters and see what you come up with!  The documentation, including optional arguments for each filter can be found here: http://p5js.org/reference/#/p5/filter
 
 ##Video Pixels Example
 ```javascript
