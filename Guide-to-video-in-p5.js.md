@@ -171,6 +171,10 @@ Notice the ```filter()``` method.  There are currently 8 filters we can apply to
 Try playing with each of the filters and see what you come up with!  The documentation, including optional arguments for each filter can be found here: http://p5js.org/reference/#/p5/filter
 
 ##Video Pixels Example
+
+Aside from filters, we can manipulate video images on a per pixel basis.  Pixel manipulation can be extremely powerful, but might also be heavy on the browser if there are a lot of pixels to loop through.  As such, it's generally better to loop through smaller video sizes than larger to avoid crashing the browser.
+
+
 ```javascript
 /*
  * @name Video Pixels
