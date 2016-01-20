@@ -1,4 +1,4 @@
-Welcome to the DM-GY6063A-Creative-Coding-F2015 wiki!  Some setup items before we begin the class.
+Welcome to the DM-GY6063A-Creative-Coding wiki!  Some setup items before we begin the class.
 
 1. Download and install p5.js editor: http://p5js.org/download/ 
 2. download and install git: http://git-scm.com/downloads
