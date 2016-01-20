@@ -1,14 +1,15 @@
 Welcome to the DM-GY6063A-Creative-Coding wiki!  Some setup items before we begin the class.
 
 1. Download and install p5.js editor: http://p5js.org/download/ 
-2. download and install git: http://git-scm.com/downloads
-3. go to github.com and make a (free) account: https://github.com/join
-4. go to our class GitHub Repository: [https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/](https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/)
+2. Download and install git: http://git-scm.com/downloads
+3. Create a free Github account: https://github.com/join
+4. Go to our class GitHub Repository: [https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/](https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/)
 6. Follow the getting started with git and github guide [here](https://docs.google.com/presentation/d/1DzMJ06QT7Rvy0lqCBEkFvKn9GrhkrYncGQqhNJXR19s/edit?usp=sharing)
 7. (Mac users only) [Homebrew](http://brew.sh/)
+
 Other item's you'll eventually need in this class:
 - A standard text editor.  I prefer [Sublime Text](http://www.sublimetext.com/), but any other text editor will do!
 - ffmpeg
-  (Mac users only) ```brew install ffmpeg``` (Windows users only) [ffmpeg installation instructions](http://www.wikihow.com/Install-FFmpeg-on-Windows)
+  (Mac users only) ```brew install ffmpeg```. (Windows users only) [ffmpeg installation instructions](http://www.wikihow.com/Install-FFmpeg-on-Windows).
 - imagemagick
-- RenderCam chrome extension: https://chrome.google.com/webstore/detail/rendercan/enlfmgpmfaibbeoelliknejffljklemg?hl=en-US
+- RenderCam chrome extension: For screen grabs and animated outputs [Link](https://chrome.google.com/webstore/detail/rendercan/enlfmgpmfaibbeoelliknejffljklemg?hl=en-US)
