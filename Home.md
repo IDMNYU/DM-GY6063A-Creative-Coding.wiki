@@ -8,3 +8,6 @@ Welcome to the DM-GY6063A-Creative-Coding wiki!  Some setup items before we begi
 
 Other item's you'll eventually need in this class:
 - A standard text editor.  I prefer [Sublime Text](http://www.sublimetext.com/), but any other text editor will do!
+- ffmpeg
+- imagemagick
+- RenderCam chrome extension: https://chrome.google.com/webstore/detail/rendercan/enlfmgpmfaibbeoelliknejffljklemg?hl=en-US
