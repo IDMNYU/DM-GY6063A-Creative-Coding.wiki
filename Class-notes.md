@@ -8,9 +8,12 @@ Week 2: https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jr
 
 Week 3: https://docs.google.com/presentation/d/1bbWjpFVe61LNR3l_IjBpFmZ8B63NptGgwG490ydWc6c/
 
-Week 4: https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/
+Week 4 (Color): https://docs.google.com/presentation/d/1mbd71njyP1qHwvV2zP3CP-ccBCeu76etxJ-xv7RcbiA/edit#slide=id.gf1cfc1dee_0_60
 
-Week 5: https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-iNZ6KXKZuto/edit
+Week 5:
+https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/
+
+https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-iNZ6KXKZuto/edit
 
 Week 6: https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit
 
