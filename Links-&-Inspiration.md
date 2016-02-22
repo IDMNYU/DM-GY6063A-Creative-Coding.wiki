@@ -2,6 +2,7 @@
 - [https://github.com/ITPNYU/ICM-2015/wiki/Projects](https://github.com/ITPNYU/ICM-2015/wiki/Projects)
 
 # Tutorial Videos
+- [Official p5.js tutorials](http://p5js.org/tutorials/)
 - [ICM Video Series](http://icm.shiffman.net/)
 - [Nature of Code on Vimeo](http://vimeo.com/channels/natureofcode)
 - [Dan Shiffman's p5.js video tutorials](https://www.youtube.com/user/shiffman/playlists?shelf_id=14&view=50&sort=dd)
