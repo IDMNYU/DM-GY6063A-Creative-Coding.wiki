@@ -5,7 +5,8 @@ Welcome to the DM-GY6063A-Creative-Coding wiki!  Some setup items before we begi
 3. Create a free Github account: https://github.com/join
 4. Go to our class GitHub Repository: [https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/](https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/)
 6. Follow the getting started with git and github guide [here](https://docs.google.com/presentation/d/1DzMJ06QT7Rvy0lqCBEkFvKn9GrhkrYncGQqhNJXR19s/edit?usp=sharing)
-7. (Mac users only) [Homebrew](http://brew.sh/)
+7. Create your creative coding repository on Github.com.  It should be titled: ```[yourname]-CCS16```
+8. Create a Tumblr blog for Creative Coding.  It doesn't matter what the blog is titled, however it's only use should be for Creative Coding Class.
 
 Other item's you'll eventually need in this class:
 - A standard text editor.  I prefer [Sublime Text](http://www.sublimetext.com/), but any other text editor will do!
