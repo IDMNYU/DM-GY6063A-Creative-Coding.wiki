@@ -2,17 +2,17 @@ The following are blogs maintained by students of Creative Coding DM-GY 6063:
 
 Patrick Moraitis: http://pm1951ccs16.tumblr.com/
 
-Irina Uk	https://www.tumblr.com/blog/irinascode
+Irina Uk	https://irinascode.tumblr.com
 
-Erica Jones	https://www.tumblr.com/blog/ejonesccs16
+Erica Jones	https://ejonesccs16.tumblr.com/blog
 
 Lillian Warner	http://lwarnerccs16.tumblr.com/
 
 Tatiana Pilon	http://tatianapilon.tumblr.com/
 
-Rui Su	https://www.tumblr.com/blog/miyacee09007-blog
+Rui Su	https://miyacee09007-blog.tumblr.com
 
-Claire Menegus	https://www.tumblr.com/blog/letsburritoloco
+Claire Menegus	https://letsburritoloco.tumblr.com
 
 Melissa Garber	http://jargonbingo.tumblr.com
 
@@ -26,12 +26,12 @@ Morgan Kaschak	http://creativecodingmorglr.tumblr.com
 
 Marijke Jorritsma	http://marijkecodes.tumblr.com/
 
-Inna Sheflyand 	https://www.tumblr.com/blog/is1306
+Inna Sheflyand 	https://is1306.tumblr.com
 
-Jasmine Chabra	https://www.tumblr.com/blog/jchabra-creativecoding
+Jasmine Chabra	https://jchabra-creativecoding.tumblr.com
 
-Sam Patel 	https://www.tumblr.com/blog/creativecoderidmnyu
+Sam Patel 	https://creativecoderidmnyu.tumblr.com/
 
 April Mutuc	http://aprilmutuc.tumblr.com/
 
-akhil mandepudi	https://www.tumblr.com/blog/makhil006
+akhil mandepudi	https://makhil006.tumblr.com
