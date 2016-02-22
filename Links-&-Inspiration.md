@@ -4,14 +4,16 @@
 # Tutorial Videos
 - [ICM Video Series](http://icm.shiffman.net/)
 - [Nature of Code on Vimeo](http://vimeo.com/channels/natureofcode)
+- [Dan Shiffman's p5.js video tutorials](https://www.youtube.com/user/shiffman/playlists?shelf_id=14&view=50&sort=dd)
 
-# Processing
+# Other Creative Coding related
+## Processing
 - [Open Processing](http://www.openprocessing.org/)
 - [Learning Processing](http://www.learningprocessing.com/)
 - [Processing Cheat Sheet](http://assets.surattack.com/files/processing_cheat_sheet_english.pdf)
 - [Joy of Processing](http://joyofprocessing.com/)
 
-# Openframeworks
+## Openframeworks
 - [oFBook](https://github.com/openframeworks/ofBook/tree/master/chapters)
 - [Openframeworks cheat sheet by Paul Cheng](https://www.dropbox.com/s/fcv9ux3c080xzq2/openFrameworks%20Cheat%20Sheet%20and%20Quick%20Reference%20V0.3.pdf?dl=0)
 
@@ -29,5 +31,5 @@
 - [Motionographer](http://motionographer.com/)
 - [http://donottouch.org/](http://donottouch.org/)
 
-#Other technologies
+# Other technologies
 - [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
