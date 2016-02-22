@@ -5,7 +5,7 @@
 - [Official p5.js tutorials](http://p5js.org/tutorials/)
 - [ICM Video Series](http://icm.shiffman.net/)
 - [Nature of Code on Vimeo](http://vimeo.com/channels/natureofcode)
-- [Dan Shiffman's p5.js video tutorials](https://www.youtube.com/user/shiffman/playlists?shelf_id=14&view=50&sort=dd)
+- [Dan Shiffman's p5.js video tutorials](https://vimeo.com/channels/learningp5js/)
 
 # Other Creative Coding related
 ## Processing
