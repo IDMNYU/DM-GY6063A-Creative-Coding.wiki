@@ -4,7 +4,7 @@ Patrick Moraitis: http://pm1951ccs16.tumblr.com/
 
 Irina Uk	https://irinascode.tumblr.com
 
-Erica Jones	https://ejonesccs16.tumblr.com/blog
+Erica Jones	https://ejonesccs16.tumblr.com
 
 Lillian Warner	http://lwarnerccs16.tumblr.com/
 
