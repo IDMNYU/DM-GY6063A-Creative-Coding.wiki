@@ -31,6 +31,7 @@
 - [Creators Project](http://thecreatorsproject.vice.com/en_us)
 - [Motionographer](http://motionographer.com/)
 - [http://donottouch.org/](http://donottouch.org/)
+- [Visualizing Math Tumblr](http://visualizingmath.tumblr.com/)
 
 # Other technologies
 - [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
