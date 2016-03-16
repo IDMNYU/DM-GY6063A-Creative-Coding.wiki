@@ -12,11 +12,16 @@ Week 4 (Color): https://docs.google.com/presentation/d/1mbd71njyP1qHwvV2zP3CP-cc
 
 Week 5: https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-iNZ6KXKZuto/edit
 
-Week 6: https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit
+Week 6: Transformation
 
-Week 7 (Harmonic Motion and animation): - [Notes](https://docs.google.com/presentation/d/10AxpPgsKxpps5qSGPg2xPAsDr7g_Wn7cfGUwPtiSvzY/edit)
+- [Notes](https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit)
+
+Week 7: Harmonic Motion and animation
+
+- [Notes](https://docs.google.com/presentation/d/10AxpPgsKxpps5qSGPg2xPAsDr7g_Wn7cfGUwPtiSvzY/edit)
 - [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/49d9247fc6e61932846695199c5db38dbcd80675/week_07/index.html)
-Week 8 : guest lecture. No notes.
+
+Week 8 : Text manipulation and typography
 
 Week 9 : https://docs.google.com/presentation/d/1JfUEz8eAfKa2IgoM4i6pd5cUBy5fwI04JW9p5QfJWmg/edit?usp=sharing
 
