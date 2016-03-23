@@ -38,7 +38,7 @@ Week 7: Harmonic Motion and animation
 Week 8 : Text manipulation and typography
 
 - [Notes](https://docs.google.com/presentation/d/1voEdH3MFzpi6X53ZRXvFBBRYuPHZJeF_TESdiMP08Dk/edit#slide=id.g120f953a8f_0_0)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/3a1132a3d72745b8085ec899e1cb988651cc0b6e/week_08/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/d8cf738233bb1c0e64390cd8aa2deb4d9330b2d8/week_08/index.html)
 
 Week 9 : Object Oriented Programming
 
