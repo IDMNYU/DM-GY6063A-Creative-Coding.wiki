@@ -37,6 +37,9 @@ Week 7: Harmonic Motion and animation
 
 Week 8 : Text manipulation and typography
 
+- [Notes]()
+- [Interactive Examples]()
+
 Week 9 : Object Oriented Programming
 
 - [Notes](https://docs.google.com/presentation/d/1JfUEz8eAfKa2IgoM4i6pd5cUBy5fwI04JW9p5QfJWmg/edit?usp=sharing)
