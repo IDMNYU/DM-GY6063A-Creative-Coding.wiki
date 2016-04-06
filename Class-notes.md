@@ -48,7 +48,11 @@ Week 9 : Object Oriented Programming
 Week 10 : The Document Object Model (DOM)
 - [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
 
-Week 11: https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing
+Week 11 : Data Visualization and working with APIs
+
+Week 12 : Image
+
+Week 13 : Video, ffmpeg and imagemagick.
 
 ## Addendum
 Randomness & Noise:
@@ -56,3 +60,6 @@ Randomness & Noise:
 
 Vectors & Forces:
 - [Notes](https://docs.google.com/presentation/d/1HKC2IpUrUNmirmeFNjorWMfQU1Lbcc-OysFLGKiweo0/edit?usp=sharing)
+
+Clients & Servers:
+- [Notes](https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing)
