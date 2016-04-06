@@ -47,6 +47,7 @@ Week 9 : Object Oriented Programming
 
 Week 10 : The Document Object Model (DOM)
 - [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/2c668b8/week_10/index.html)
 
 Week 11 : Data Visualization and working with APIs
 
