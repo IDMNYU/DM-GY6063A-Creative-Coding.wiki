@@ -46,6 +46,6 @@ Week 9 : Object Oriented Programming
 - [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/4e9c1d4/week_09/index.html)
 
 Week 10 : The Document Object Model (DOM)
-- [Notes](https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/edit)
+- [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
 
 Week 11: https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing
