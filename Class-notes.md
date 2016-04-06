@@ -49,3 +49,10 @@ Week 10 : The Document Object Model (DOM)
 - [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
 
 Week 11: https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing
+
+## Addendum
+Randomness & Noise:
+- [Notes](https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/edit)
+
+Vectors & Forces:
+- [Notes](https://docs.google.com/presentation/d/1HKC2IpUrUNmirmeFNjorWMfQU1Lbcc-OysFLGKiweo0/edit?usp=sharing)
