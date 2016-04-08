@@ -54,8 +54,9 @@ Week 11 : Data Visualization and working with APIs
 Week 12 : Image
 
 Week 13 : Video, ffmpeg and imagemagick.
+- [Notes](https://docs.google.com/presentation/d/1s-M4wnKlBCuyrgIJNmQiVhTrewf3K3l-k_bqw_WZ6Cc/edit?usp=sharing)
 
-## Addendum
+## Addendum / Misc.
 Randomness & Noise:
 - [Notes](https://docs.google.com/presentation/d/16WneVKkEnNERMIsv0-qy7j2o2cRcNzNJMZkhPlAh4ig/edit)
 
@@ -65,5 +66,11 @@ Vectors & Forces:
 Clients & Servers:
 - [Notes](https://docs.google.com/presentation/d/1KeqWiD4QkspsvTe9B6GpSHEljBloWgjI8FVWs0rw-UI/edit?usp=sharing)
 
+Apis:
+- [Notes](https://docs.google.com/presentation/d/1g37QeJCY8K-CqJZ7JpLKBj1nO_40wP9c3m9eo7zHUdc/edit?usp=sharing)
+
 Intro to 3D:
 - [Notes](https://docs.google.com/presentation/d/1VhCsLa8VxZmDR3stkuaw-_oC_r-KCjGJCNudzVDmH6g/edit?usp=sharing)
+
+Computer Vision and OpenCV:
+- [Notes](https://docs.google.com/presentation/d/1INk56qDwH5TfinI57y9UcUN2bfJ3P8A6Z-lQj0UlAhs/edit?usp=sharing)
