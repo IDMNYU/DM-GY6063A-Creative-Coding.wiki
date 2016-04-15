@@ -8,7 +8,7 @@ Week 1: Introduction to the class.
 Week 2: Variables and data types. Conditionals.
 
 - [Notes](https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/f5685e6b0479a742986648b39fe0f93e9f8fe391/week_02/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/dad6971/week_02/index.html)
 
 Week 3: Arrays, Collections / Looping, repetition
 
