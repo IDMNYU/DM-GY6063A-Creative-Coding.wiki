@@ -51,6 +51,7 @@ Week 10 : The Document Object Model (DOM)
 
 Week 11 : Data Visualization and working with APIs
 - [Notes](https://docs.google.com/presentation/d/1YwWWDx0bjV9jViGQJxWbgN0zWJryH7B8Vc99Ue8uwD0/edit?usp=sharing)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/d924391/week_11/index.html)
 
 Week 12 : Image
 
