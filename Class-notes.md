@@ -57,6 +57,7 @@ Week 12 : Image
 
 Week 13 : Video, ffmpeg and imagemagick.
 - [Notes](https://docs.google.com/presentation/d/1s-M4wnKlBCuyrgIJNmQiVhTrewf3K3l-k_bqw_WZ6Cc/edit?usp=sharing)
+- [Video guide](https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/wiki/Guide-to-video-in-p5.js)
 
 ## Addendum / Misc.
 Randomness & Noise:
