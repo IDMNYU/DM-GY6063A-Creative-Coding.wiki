@@ -11,6 +11,6 @@ Welcome to the DM-GY6063A-Creative-Coding wiki!  Some setup items before we begi
 Other item's you'll eventually need in this class:
 - A standard text editor.  I prefer [Sublime Text](http://www.sublimetext.com/), but any other text editor will do!
 - ffmpeg
-  (Mac users only) ```brew install ffmpeg```. (Windows users only) [ffmpeg installation instructions](http://www.wikihow.com/Install-FFmpeg-on-Windows).
-- imagemagick
+  (Mac users only) [installation link](http://www.ffmpegmac.net/). (Windows users only) [ffmpeg installation instructions](http://www.wikihow.com/Install-FFmpeg-on-Windows).
+- [imagemagick](http://www.imagemagick.org/script/index.php)
 - RenderCam chrome extension: For screen grabs and animated outputs [Link](https://chrome.google.com/webstore/detail/rendercan/enlfmgpmfaibbeoelliknejffljklemg?hl=en-US)
