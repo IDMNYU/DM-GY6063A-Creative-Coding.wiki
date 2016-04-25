@@ -55,7 +55,7 @@ Week 11 : Data Visualization and working with APIs
 
 Week 12 : Image
 - [Notes](https://docs.google.com/presentation/d/1W0TeFQ4HdbUBz6wHXtGkOcrB6KgyNbstjZs0iCq10Kw/edit?usp=sharing)
-
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/dca8069/week_12/index.html)
 Week 13 : Video, ffmpeg and imagemagick.
 - [Notes](https://docs.google.com/presentation/d/1s-M4wnKlBCuyrgIJNmQiVhTrewf3K3l-k_bqw_WZ6Cc/edit?usp=sharing)
 - [Video guide](https://github.com/IDMNYU/DM-GY6063A-Creative-Coding/wiki/Guide-to-video-in-p5.js)
