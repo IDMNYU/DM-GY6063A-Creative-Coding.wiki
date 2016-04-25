@@ -35,3 +35,5 @@ Sam Patel 	https://creativecoderidmnyu.tumblr.com/
 April Mutuc	http://aprilmutuc.tumblr.com/
 
 akhil mandepudi	https://makhil006.tumblr.com
+
+Aurora B: http://aurobri.tumblr.com/
