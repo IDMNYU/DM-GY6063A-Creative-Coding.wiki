@@ -152,23 +152,9 @@ function setup() {
 function draw() {
   background(150);
   image(space,10,10); // draw the video frame to canvas
-  filter('GRAY');
   image(space,150,150); // draw a second copy to canvas
 }
 ```
-
-Notice the ```filter()``` method.  There are currently 8 filters we can apply to images, and they are:
-
-- threshold
-- gray
-- invert
-- posterize
-- opaque
-- blur
-- errode
-- dillate 
-
-Try playing with each of the filters and see what you come up with!  The documentation, including optional arguments for each filter can be found here: http://p5js.org/reference/#/p5/filter
 
 ##Video Pixels Example
 
