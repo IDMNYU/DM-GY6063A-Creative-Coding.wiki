@@ -158,7 +158,7 @@ function draw() {
 
 ##Video Pixels Example
 
-Aside from filters, we can manipulate video images on a per pixel basis.  Pixel manipulation can be extremely powerful, but might also be heavy on the browser if there are a lot of pixels to loop through.  As such, it's generally better to loop through smaller video sizes than larger to avoid crashing the browser.
+We can manipulate video images on a per pixel basis.  Pixel manipulation can be extremely powerful, but might also be heavy on the browser if there are a lot of pixels to loop through.  As such, it's generally better to loop through smaller video sizes than larger to avoid crashing the browser.  Try recreating the effect Michel Gondry uses in [The White Stripes' Fell in Love With a Girl](https://www.youtube.com/watch?v=fTH71AAxXmM)
 
 
 ```javascript
