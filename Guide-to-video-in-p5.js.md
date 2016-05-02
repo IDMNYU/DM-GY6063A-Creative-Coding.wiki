@@ -2,7 +2,8 @@
 
 This document should get you started with video in p5.js.  To run the examples, you'll need video files on your local machine.  Feel free to use your own files, or you can download open source video from:
 
-- http://www.open-video.org/index.php : most of the downloadable videos are in mpeg1 video format.  
+- [archive.org](//archive.org)
+- [open-video.org](http://www.open-video.org/index.php) : most of the downloadable videos are in mpeg1 video format.  
 
 A note on video format: To play video on the web, we'll need the files to be in mpeg4/h264/webm/ogg formats.  If you have Adobe Creative Cloud on your computer, you can use Adobe Media Encoder to transcode video formats.  There are a number of open source alternatives for video transcoding as well.  The most popular open source media transcoder is ffmpeg (https://www.ffmpeg.org/).  
 
