@@ -8,54 +8,54 @@ Week 1: Introduction to the class.
 Week 2: Variables and data types. Conditionals.
 
 - [Notes](https://docs.google.com/presentation/d/1KMCqFJudSKnhWdliRDJPuWWdq-WjH2jrp71AlzWDVO4/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/022105a/week_02/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_02/index.html)
 
 Week 3: Looping, repetition
 
 - [Notes](https://docs.google.com/presentation/d/1bbWjpFVe61LNR3l_IjBpFmZ8B63NptGgwG490ydWc6c/)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/f5685e6b0479a742986648b39fe0f93e9f8fe391/week_03/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_03/index.html)
 
 Week 4: Color 
 
 - [Notes](https://docs.google.com/presentation/d/1mbd71njyP1qHwvV2zP3CP-ccBCeu76etxJ-xv7RcbiA/edit#slide=id.gf1cfc1dee_0_60)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/f5685e6b0479a742986648b39fe0f93e9f8fe391/week_04/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_04/index.html)
 
 Week 5: Function
 
 - [Notes](https://docs.google.com/presentation/d/1p0Gez9SMTsPJ1z4vX5WjqiCl9YIVDPF-iNZ6KXKZuto/edit)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/49d9247fc6e61932846695199c5db38dbcd80675/week_05/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_05/index.html)
 
 Week 6: Transformation
 
 - [Notes](https://docs.google.com/presentation/d/1pPRxi0MdmQnS7hbXbmy575h1reMgdEj_fliRglg8hJs/edit)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/49d9247fc6e61932846695199c5db38dbcd80675/week_06/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_06/index.html)
 
 Week 7: Harmonic Motion and animation
 
 - [Notes](https://docs.google.com/presentation/d/10AxpPgsKxpps5qSGPg2xPAsDr7g_Wn7cfGUwPtiSvzY/edit)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/49d9247fc6e61932846695199c5db38dbcd80675/week_07/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_07/index.html)
 
 Week 8 : Text manipulation and typography
 
 - [Notes](https://docs.google.com/presentation/d/1voEdH3MFzpi6X53ZRXvFBBRYuPHZJeF_TESdiMP08Dk/edit#slide=id.g120f953a8f_0_0)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/d8cf738233bb1c0e64390cd8aa2deb4d9330b2d8/week_08/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_08/index.html)
 
 Week 9 : Object Oriented Programming
 
 - [Notes](https://docs.google.com/presentation/d/1JfUEz8eAfKa2IgoM4i6pd5cUBy5fwI04JW9p5QfJWmg/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/4e9c1d4/week_09/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_09/index.html)
 
 Week 10 : The Document Object Model (DOM)
 - [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/2c668b8/week_10/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_10/index.html)
 
 Week 11 : Data Visualization and working with APIs
 - [Notes](https://docs.google.com/presentation/d/1YwWWDx0bjV9jViGQJxWbgN0zWJryH7B8Vc99Ue8uwD0/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/05e8975/week_11/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_11/index.html)
 
 Week 12 : Image
 - [Notes](https://docs.google.com/presentation/d/1W0TeFQ4HdbUBz6wHXtGkOcrB6KgyNbstjZs0iCq10Kw/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/dca8069/week_12/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/1956cf7/week_12/index.html)
 
 Week 13 : Video, ffmpeg and imagemagick.
 - [Notes](https://docs.google.com/presentation/d/1s-M4wnKlBCuyrgIJNmQiVhTrewf3K3l-k_bqw_WZ6Cc/edit?usp=sharing)
