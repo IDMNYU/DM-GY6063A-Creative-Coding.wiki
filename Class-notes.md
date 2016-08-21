@@ -38,12 +38,12 @@ Week 7: Harmonic Motion and animation
 Week 8 : Collections and Object Oriented Programming
 
 - [Notes](https://docs.google.com/presentation/d/1JfUEz8eAfKa2IgoM4i6pd5cUBy5fwI04JW9p5QfJWmg/edit?usp=sharing)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/83a33fc/week_09/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/83a33fc/week_08/index.html)
 
 Week 9 : Text manipulation and typography
 
 - [Notes](https://docs.google.com/presentation/d/1voEdH3MFzpi6X53ZRXvFBBRYuPHZJeF_TESdiMP08Dk/edit#slide=id.g120f953a8f_0_0)
-- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/83a33fc/week_08/index.html)
+- [Interactive Examples](https://cdn.rawgit.com/IDMNYU/DM-GY6063A-Creative-Coding/83a33fc/week_09/index.html)
 
 Week 10 : The Document Object Model (DOM)
 - [Notes](https://docs.google.com/presentation/d/1MaXIgMoMWMuMKgLlU9WCocRwE6gIl7c-IAM_Rd9gD04/edit)
