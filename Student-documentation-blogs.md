@@ -12,8 +12,8 @@ Github: https://github.com/kathleenalexandra/kathleenbryan-CreativeCoding
 Tumblr: http://kathleenalexandrabryan.tumblr.com/
 
 Sara Camnasio
-Github: https://github.com/scamnasio/Saracamnasio-CreativeCoding
-Tumblr: http://sara-idm.tumblr.com/creative-coding
+Github: https://github.com/scamnasio/Saracamnasio-CreativeCoding/
+Tumblr: http://sara-idm.tumblr.com/creative-coding/
 
 Baris Siniksaran
 https://github.com/barsho/BarisSiniksaran-CreativeCoding
