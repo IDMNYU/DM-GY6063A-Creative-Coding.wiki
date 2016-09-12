@@ -1,6 +1,6 @@
 The following are blogs maintained by students of Creative Coding DM-GY 6063:
 
-<h3>Alexandros Lotsos</h3>
+<p>Alexandros Lotsos</p>
 <ul>
    <li>https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding</li>
    <li>http://bluemute.tumblr.com/</li>
