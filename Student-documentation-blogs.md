@@ -6,7 +6,10 @@ https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding
 Vhalerie Lee
 https://github.com/vhalerie/VhalerieLee-CreativeCoding
 
-https://github.com/kathleenalexandra/kathleenbryan-CreativeCoding
+Kathleen Bryan
+Github: https://github.com/kathleenalexandra/kathleenbryan-CreativeCoding
+Tumblr: http://kathleenalexandrabryan.tumblr.com/
+
 
 Baris Siniksaran
 https://github.com/barsho/BarisSiniksaran-CreativeCoding
