@@ -1,5 +1,6 @@
 The following are blogs maintained by students of Creative Coding DM-GY 6063:
 
+Alexandros Lotsos
 https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding
 
 Vhalerie Lee
