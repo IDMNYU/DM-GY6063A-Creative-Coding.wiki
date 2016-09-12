@@ -1,11 +1,10 @@
 The following are blogs maintained by students of Creative Coding DM-GY 6063:
 
-Alexandros Lotsos
-<br>
-https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding
-<br>
-http://bluemute.tumblr.com/
-<br>
+<h3>Alexandros Lotsos</h3>
+<ul>
+   <li>https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding</li>
+   <li>http://bluemute.tumblr.com/</li>
+</ul>
 
 Vhalerie Lee
 https://github.com/vhalerie/VhalerieLee-CreativeCoding
