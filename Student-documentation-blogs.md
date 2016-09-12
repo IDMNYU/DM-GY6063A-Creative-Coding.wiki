@@ -5,5 +5,4 @@ https://github.com/alexlo94/AlexandrosLotsos-CreativeCoding
 Vhalerie Lee
 https://github.com/vhalerie/VhalerieLee-CreativeCoding
 
-Kai-han Chang
-https://github.com/rasca0027/KellyChang-CreativeCoding
+https://github.com/kathleenalexandra/kathleenbryan-CreativeCoding
