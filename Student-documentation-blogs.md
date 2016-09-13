@@ -19,3 +19,26 @@ Tumblr: http://sara-idm.tumblr.com/creative-coding/
 
 Baris Siniksaran
 https://github.com/barsho/BarisSiniksaran-CreativeCoding
+http://barisccnyu.tumblr.com/
+
+Kai-han Chang
+Tumblr: http://kellychang.tumblr.com/
+Github Repo: https://github.com/rasca0027/KellyChang-CreativeCoding
+
+Mayukh Goswami
+Repo
+https://github.com/mayukhgoswami1337/Mayukh-Goswami-CreativeCoding
+Tumblr
+https://www.tumblr.com/blog/mayukhsart
+
+Hasan Ahmed Ansari:
+https://github.com/HasanAhmedAnsari/HasanAhmedAnsari-CreativeCoding
+https://www.tumblr.com/blog/hasanahmedansari
+
+Mateo Hernandez Almeyda
+https://github.com/mateohdzal/MateoHernandez-CreativeCoding
+www.tumblr.com/blog/mh4591
+
+Subigya Basnet
+https://github.com/subigyab/SubigyaBasnet-CreativeCoding
+
