@@ -46,3 +46,7 @@ http://subigyab.tumblr.com/CreativeCoding
 Rose Bender
 https://github.com/RoseBender/RoseBender-CreativeCoding
 http://drrosenstein.tumblr.com/
+
+Jingya Sun
+https://github.com/jysunhelen/-Jingya-Sun--CCS16
+https://www.tumblr.com/blog/jysun
