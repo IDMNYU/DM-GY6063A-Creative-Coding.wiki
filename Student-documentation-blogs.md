@@ -50,3 +50,6 @@ http://drrosenstein.tumblr.com/
 Jingya Sun
 https://github.com/jysunhelen/-Jingya-Sun--CCS16
 https://www.tumblr.com/blog/jysun
+
+Tianze Gao
+https://github.com/tianzegao/gaotianze-creativecoding
