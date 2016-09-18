@@ -1,4 +1,4 @@
-The following are blogs maintained by students of Creative Coding DM-GY 6063:
+The following are blogs maintained by students of Creative Coding DM-GY 6063 (section A):
 
 Alexandros Lotsos<br>
 http://bluemute.tumblr.com/<br>
