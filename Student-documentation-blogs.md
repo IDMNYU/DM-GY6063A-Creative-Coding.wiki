@@ -42,3 +42,7 @@ www.tumblr.com/blog/mh4591
 Subigya Basnet
 https://github.com/subigyab/SubigyaBasnet-CreativeCoding
 http://subigyab.tumblr.com/CreativeCoding
+
+Rose Bender
+https://github.com/RoseBender/RoseBender-CreativeCoding
+http://drrosenstein.tumblr.com/
