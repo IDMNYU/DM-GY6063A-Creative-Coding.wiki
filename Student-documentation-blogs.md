@@ -53,3 +53,7 @@ https://www.tumblr.com/blog/jysun
 
 Tianze Gao
 https://github.com/tianzegao/gaotianze-creativecoding
+
+Jing Huang
+https://github.com/Cathrynhuang/JingHuang-CreativeCoding
+http://cathrynhuang.tumblr.com/
