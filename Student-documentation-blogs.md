@@ -57,3 +57,7 @@ https://github.com/tianzegao/gaotianze-creativecoding
 Jing Huang
 https://github.com/Cathrynhuang/JingHuang-CreativeCoding
 http://cathrynhuang.tumblr.com/
+
+Shang Liang
+https://github.com/ShuangLiang1993/ShuangLiang-Week-1
+http://shuangliang1993.tumblr.com
