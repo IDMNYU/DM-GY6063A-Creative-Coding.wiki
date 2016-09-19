@@ -37,7 +37,7 @@
 - [John Whitney](https://www.youtube.com/watch?v=TbV7loKp69s)
 - [Lillian Schwartz](https://www.youtube.com/watch?v=nKGrz4AMbqk&index=6&list=PLiAAvpUW05vgh5jGx5Y-X3mMtGM9gesh4)
 - [Michael A. Noll](http://digitalartmuseum.org/noll/artworks.html)
-
+- [Sol Lewitt wall drawings](https://github.com/wholepixel/solving-sol)
 
 # Other technologies
 - [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
