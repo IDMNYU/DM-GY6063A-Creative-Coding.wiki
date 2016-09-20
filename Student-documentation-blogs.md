@@ -53,6 +53,7 @@ https://www.tumblr.com/blog/jysun
 
 Tianze Gao
 https://github.com/tianzegao/gaotianze-creativecoding
+http://gaotianze-creativecoding.tumblr.com/
 
 Jing Huang
 https://github.com/Cathrynhuang/JingHuang-CreativeCoding
@@ -61,3 +62,10 @@ http://cathrynhuang.tumblr.com/
 Shang Liang
 https://github.com/ShuangLiang1993/ShuangLiang-Week-1
 http://shuangliang1993.tumblr.com
+
+Tug Brice
+http://nyullama.tumblr.com/
+https://github.com/housellama/TugBrice-CreativeCoding
+
+Charmaine Sum
+http://sumcharmaine.tumblr.com/
