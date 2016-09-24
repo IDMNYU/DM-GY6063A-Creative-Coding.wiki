@@ -59,8 +59,8 @@ Jing Huang
 https://github.com/Cathrynhuang/JingHuang-CreativeCoding
 http://cathrynhuang.tumblr.com/
 
-Shang Liang
-https://github.com/ShuangLiang1993/ShuangLiang-Week-1
+Shuang Liang
+https://github.com/ShuangLiang1993/ShuangLiang-Creative_Coding
 http://shuangliang1993.tumblr.com
 
 Tug Brice
