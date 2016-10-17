@@ -33,6 +33,9 @@
 - [http://donottouch.org/](http://donottouch.org/)
 - [Visualizing Math Tumblr](http://visualizingmath.tumblr.com/)
 
+# Writings
+- [Mechanized Art and the Mad Mathematician](http://remkoscha.nl/iaaa/artificial/papers/boas.html)
+- [A computer's view on the future of art and photography.](http://remkoscha.nl/iaaa/hh/melbourn.html)
 # Digital arts pioneers
 - [John Whitney](https://www.youtube.com/watch?v=TbV7loKp69s)
   - [Experiments in Motion Graphics](https://archive.org/details/experimentsinmotiongraphics)
