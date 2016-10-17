@@ -35,6 +35,7 @@
 
 # Digital arts pioneers
 - [John Whitney](https://www.youtube.com/watch?v=TbV7loKp69s)
+  - [Experiments in Motion Graphics](https://archive.org/details/experimentsinmotiongraphics)
 - [Lillian Schwartz](https://www.youtube.com/watch?v=nKGrz4AMbqk&index=6&list=PLiAAvpUW05vgh5jGx5Y-X3mMtGM9gesh4)
 - [Michael A. Noll](http://digitalartmuseum.org/noll/artworks.html)
 - [Sol Lewitt wall drawings](https://github.com/wholepixel/solving-sol)
