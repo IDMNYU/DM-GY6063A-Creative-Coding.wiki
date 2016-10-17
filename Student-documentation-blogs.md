@@ -69,4 +69,4 @@ https://github.com/housellama/TugBrice-CreativeCoding
 
 Charmaine Sum
 http://sumcharmaine.tumblr.com/
-https://github.com/sumkt/DM-GY6063A-Creative-Coding
+https://github.com/sumkt/sumkt-DM-GY6063A-Creative-Coding
