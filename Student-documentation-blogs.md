@@ -21,9 +21,6 @@ Baris Siniksaran
 https://github.com/barsho/BarisSiniksaran-CreativeCoding
 http://barisccnyu.tumblr.com/
 
-Kai-han Chang
-Tumblr: http://kellychang.tumblr.com/
-Github Repo: https://github.com/rasca0027/KellyChang-CreativeCoding
 
 Mayukh Goswami
 Repo
