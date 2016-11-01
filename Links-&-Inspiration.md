@@ -47,3 +47,6 @@
 # Other technologies
 - [Websockets](http://www.davesite.com/html5-code-tutorials/html5_interactive_intro_html_5/websockets/)
 - [Text generation](https://github.com/soulwire/WTFEngine)
+
+#How to embed an iframe
+- [Link](http://www.javascriptkit.com/howto/externalhtml.shtml)
